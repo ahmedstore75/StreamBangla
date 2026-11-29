@@ -4,7 +4,7 @@
 # 📻 Live Radio Playlist
 # 🖥️ Developed by: Ahammad Ali
 # 🔗 Telegram: https://t.me/banglatvlivefree
-# 🕒 Last Updated: 2026-11-29 04:15:38 (BD Time)
+# 🕒 Last Updated: 2026-11-29 10:04:06 (BD Time)
 # 📻 Radio Count: 32
 #=================================
 
@@ -70,5 +70,5 @@ https://932y4273djv8-hls-live.mariatvcdn.it/teleradiopace3/d2274c22e9ee09eb2eda0
 https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc262697203d47d8f.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="019de785-3bd9-7f0c-9cba-351b78930e42" tvg-name="RDS Social TV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rds-social-tv.png" group-title="English",RDS Social TV
 https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
-#EXTINF:-1 tvg-name="Quran Radio TV SMC" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/quran-radio-tv-smc-5a89eb563b0115e7405d.png" group-title="Islami",Quran Radio TV SMC
+#EXTINF:-1 tvg-id="custom.quranradiotvsmc" tvg-name="Quran Radio TV SMC" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/quran-radio-tv-smc-5a89eb563b0115e7405d.png" tvg-chno="715" channel-id="custom.quranradiotvsmc" tvg-language="und" group-title="Islami",Quran Radio TV SMC
 https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
