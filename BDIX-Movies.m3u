@@ -4,8 +4,8 @@
 # 🎬 Movies & On-Demand Playlist
 # 🖥️ Developed by: Ahammad Ali
 # 🔗 Telegram: https://t.me/banglatvlivefree
-# 🕒 Last Updated: 2026-12-07 00:19:42 (BD Time)
-# 🍿 Movies Count: 116
+# 🕒 Last Updated: 2026-12-07 07:30:17 (BD Time)
+# 🍿 Movies Count: 115
 #=================================
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.postimg.cc/J0QXn2jh/20240823_020641.png",Enter 10 Bangla
@@ -54,10 +54,10 @@ https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8
 https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="CGtv" tvg-logo="https://i.imgur.com/6rsLtY7.png" group-title="VOD Italy",CGtv
 https://cgentertainment-cgtv-1-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="019efa45-db24-7232-933d-0105a23669d7" tvg-name="Drama 24" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/30554e50000b538aef52a9181052af56.jpg" group-title="News",Drama 24
-https://vods2.aynaott.com/gseriesDrama/index.m3u8
 #EXTINF:-1 tvg-id="019de785-3980-7029-a5ea-c1e27b34c6d7" tvg-name="Global TV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/global-tv-1080p-5ffc043912.png" group-title="Bnagla",Global TV
 https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
+#EXTINF:-1 tvg-id="019efa45-db24-7232-933d-0105a23669d7" tvg-name="Drama 24" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/30554e50000b538aef52a9181052af56.jpg" group-title="News",Drama 24
+https://vods2.aynaott.com/gseriesDrama/index.m3u8
 #EXTINF:-1 tvg-id="019de785-3959-77e1-84fb-723fe5548b8a" tvg-name="RTV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/verified-rtv-bangladesh-720p-6421f55b0f.png" group-title="Bnagla",RTV
 https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8
 #EXTINF:-1 tvg-id="GSeriesDrama.bd" tvg-name="G Series Drama" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/g-series-drama.png" tvg-chno="35" channel-id="GSeriesDrama.bd" tvg-country="BD" tvg-language="ben" group-title="Bnagla",G Series Drama
@@ -68,8 +68,6 @@ https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
 https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8?
 #EXTINF:-1 tvg-id="MoviePunjab.in@SD" tvg-name="Movie Punjab" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/movie-punjab-720p.png" tvg-chno="145" channel-id="MoviePunjab.in@SD" tvg-country="IN" tvg-language="pan" group-title="Bnagla",Movie Punjab
 https://samitaorigin.tangotv.in/MOVIEPUNJAB/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="PowranMedia.in@SD" tvg-name="Powran Media" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/powran-media-720p-not-24-7-d326e8b214151a457ce1.png" channel-id="PowranMedia.in@SD" tvg-country="IN" tvg-language="hin" tvg-chno="986" x-discovery-source-country="IN" group-title="Bnagla",Powran Media
-https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.in" tvg-name="Sony Movies" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-movies-563051ab.png" tvg-chno="161" channel-id="SonyMovies.in" tvg-country="IN" tvg-language="eng" group-title="Bnagla",Sony Movies
 https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
 #EXTINF:-1 tvg-id="ETVBeats.in@HD" tvg-name="ETV Beats" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/etv-beats-1080p-aa1d38c3fd.png" tvg-chno="192" channel-id="ETVBeats.in@HD" tvg-country="IN" tvg-language="tel" group-title="Indian music",ETV Beats
@@ -104,26 +102,26 @@ https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1 tvg-id="WasebTV.pk" tvg-name="Waseb TV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/waseb-tv.png" tvg-chno="425" channel-id="WasebTV.pk" tvg-country="PK" tvg-language="urd" group-title="Bnagla",Waseb TV
 https://vodzong.mjunoon.tv:8087/streamtest/WASEB-130/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.ktntv" tvg-name="KTN TV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ktn-tv-811221a8174dfa2fb737.png" tvg-chno="420" channel-id="custom.ktntv" tvg-country="PK" tvg-language="urd" group-title="Bnagla",KTN TV
-https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/playlist.m3u8
 #EXTINF:-1 tvg-id="SeeTV.pk" tvg-name="See TV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/see-tv.png" tvg-chno="422" channel-id="SeeTV.pk" tvg-country="PK" tvg-language="urd" group-title="Bnagla",See TV
 https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/playlist.m3u8
+#EXTINF:-1 tvg-id="custom.ktntv" tvg-name="KTN TV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ktn-tv-811221a8174dfa2fb737.png" tvg-chno="420" channel-id="custom.ktntv" tvg-country="PK" tvg-language="urd" group-title="Bnagla",KTN TV
+https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPNU.us@HD" tvg-name="ESPNU" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/espnu-720p-da06a20f5d.png" tvg-chno="475" channel-id="ESPNU.us@HD" tvg-country="US" tvg-language="eng" group-title="Sports",ESPNU
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1 tvg-id="BicolorPlusPremium.pe@SD" tvg-name="Bicolor+ Premium" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bicolor-plus-premium-30a78f4ccebdd9486c84.png" tvg-chno="450" channel-id="BicolorPlusPremium.pe@SD" tvg-country="PE" tvg-language="spa" group-title="Sports",Bicolor+ Premium
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
-#EXTINF:-1 tvg-id="Eurosport2.fr@Czechia" tvg-name="Euro Sport 2 Czechia" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/euro-sport-hd.png" tvg-chno="477" channel-id="Eurosport2.fr@Czechia" tvg-country="FR" tvg-language="ces" group-title="Sports",Euro Sport 2 Czechia
-http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.eurosport1" tvg-name="Eurosport 1" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/eurosport.png" tvg-chno="480" channel-id="custom.eurosport1" tvg-country="FR" tvg-language="und" group-title="Sports",Eurosport 1
 http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="GamePlus.ca@SD" tvg-name="Game+" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/game-plus-b44a1de57a.png" tvg-chno="495" channel-id="GamePlus.ca@SD" tvg-country="CA" tvg-language="eng" group-title="Sports",Game+
-https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.fr@Czechia" tvg-name="Euro Sport 2 Czechia" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/euro-sport-hd.png" tvg-chno="477" channel-id="Eurosport2.fr@Czechia" tvg-country="FR" tvg-language="ces" group-title="Sports",Euro Sport 2 Czechia
+http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport4KCzechia.cz@UHD" tvg-name="Eurosport Czechia" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/eurosport-4k-czechia-1a359dc9dd.png" tvg-chno="481" channel-id="Eurosport4KCzechia.cz@UHD" tvg-country="CZ" tvg-language="ces" group-title="Sports",Eurosport Czechia
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="HBCUGOSports.us@SD" tvg-name="HBCU-GO Sports" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/hbcu-go-sports-b82eda729052841c72dd.png" tvg-chno="499" channel-id="HBCUGOSports.us@SD" tvg-country="US" tvg-language="eng" group-title="Sports",HBCU-GO Sports
-https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="GamePlus.ca@SD" tvg-name="Game+" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/game-plus-b44a1de57a.png" tvg-chno="495" channel-id="GamePlus.ca@SD" tvg-country="CA" tvg-language="eng" group-title="Sports",Game+
+https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="InTrouble.nl@SD" tvg-name="InTrouble" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/introuble-1080p.png" tvg-chno="502" channel-id="InTrouble.nl@SD" tvg-country="NL" tvg-language="eng" group-title="Sports",InTrouble
 https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HBCUGOSports.us@SD" tvg-name="HBCU-GO Sports" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/hbcu-go-sports-b82eda729052841c72dd.png" tvg-chno="499" channel-id="HBCUGOSports.us@SD" tvg-country="US" tvg-language="eng" group-title="Sports",HBCU-GO Sports
+https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-name="Motorvision" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/motorvision-1080p.png" tvg-chno="525" channel-id="Motorvision.de@SD" tvg-country="DE" tvg-language="eng" group-title="Sports",Motorvision
 https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
 #EXTINF:-1 tvg-id="MatchUltra.ru@4K" tvg-name="Match! Ultra" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/match-ultra-d5f0557d59.png" tvg-chno="515" channel-id="MatchUltra.ru@4K" tvg-country="RU" tvg-language="rus" group-title="Sports",Match! Ultra
@@ -134,22 +132,22 @@ https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
 http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="360TuneBox.nl@SD" tvg-name="360TuneBox" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/360tunebox-1080p-c81dfec860.png" tvg-chno="624" channel-id="360TuneBox.nl@SD" tvg-country="PL" tvg-language="eng" group-title="Bnagla",360TuneBox
 https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.4kurd" tvg-name="4 Kurd" tvg-chno="625" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/4kurd-fc0383f503.png" channel-id="custom.4kurd" tvg-country="INT" tvg-language="und" group-title="Bnagla",4 Kurd
-https://4kuhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ARTFLIXMovieClassics.us" tvg-name="Artflix Movie Classics" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/artflix-movie-classics-720p-1888c5698d.png" tvg-chno="633" channel-id="ARTFLIXMovieClassics.us" tvg-country="US" tvg-language="eng" group-title="Bnagla",Artflix Movie Classics
 https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="custom.4kurd" tvg-name="4 Kurd" tvg-chno="625" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/4kurd-fc0383f503.png" channel-id="custom.4kurd" tvg-country="INT" tvg-language="und" group-title="Bnagla",4 Kurd
+https://4kuhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="30AMusic.us" tvg-name="30A Music" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/30a-music-720p-950f250b00.png" tvg-chno="623" channel-id="30AMusic.us" tvg-country="US" tvg-language="eng" group-title="Indian music",30A Music
 https://30a-tv.com/music.m3u8
-#EXTINF:-1 tvg-id="CMCUSACountryMusicChannel.us@SD" tvg-name="CMC-USA Country Music Channel" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/cmc-usa-country-music-channel-720p-8a071853aa.png" tvg-chno="647" channel-id="CMCUSACountryMusicChannel.us@SD" tvg-country="US" tvg-language="eng" group-title="Indian music",CMC-USA Country Music Channel
-https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNMovies.pt" tvg-name="AXN Movies" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/axn-movies-720p-8e8860221a.png" tvg-chno="636" channel-id="AXNMovies.pt" tvg-country="PT" tvg-language="por" group-title="English",AXN Movies
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
-#EXTINF:-1 tvg-id="custom.cinecanal" tvg-name="Cine Canal" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/cinecanal-1080p.png" tvg-chno="641" channel-id="custom.cinecanal" tvg-country="AR" tvg-language="spa" group-title="Bnagla",Cine Canal
-https://epg.pw/stream/21bedc2ca5ee8059d9421c35c4d8962ed8af45880e23656a79972d995157f21b.m3u8
-#EXTINF:-1 tvg-id="GreatEntertainmentTelevision.us" tvg-name="Great Entertainment Television" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/great-entertainment-television-47af4b111ee330a95581.png" channel-id="GreatEntertainmentTelevision.us" tvg-country="US" tvg-language="eng" tvg-chno="990" group-title="Bnagla",Great Entertainment Television
-https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="CMCUSACountryMusicChannel.us@SD" tvg-name="CMC-USA Country Music Channel" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/cmc-usa-country-music-channel-720p-8a071853aa.png" tvg-chno="647" channel-id="CMCUSACountryMusicChannel.us@SD" tvg-country="US" tvg-language="eng" group-title="Indian music",CMC-USA Country Music Channel
+https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
 #EXTINF:-1 tvg-id="GravitasMovies.us" tvg-name="Gravitas Movies" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/gravitas-movies-1080p-0311d486e7.png" tvg-chno="667" channel-id="GravitasMovies.us" tvg-country="US" tvg-language="eng" group-title="Bnagla",Gravitas Movies
 https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
+#EXTINF:-1 tvg-id="ClaroMusicaTV.co@SD" tvg-name="Claro Musica TV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/claro-musica-tv-1080p.png" tvg-chno="644" channel-id="ClaroMusicaTV.co@SD" tvg-country="CO" tvg-language="spa" group-title="Indian music",Claro Musica TV
+http://45.171.64.30:6060/play/a010
+#EXTINF:-1 tvg-id="GreatEntertainmentTelevision.us" tvg-name="Great Entertainment Television" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/great-entertainment-television-47af4b111ee330a95581.png" channel-id="GreatEntertainmentTelevision.us" tvg-country="US" tvg-language="eng" tvg-chno="990" group-title="Bnagla",Great Entertainment Television
+https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="DanceTVDeepHouseDistrict.ee@SD" tvg-name="DanceTV Deep House District" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dancetv-deep-house-district-1080p.png" tvg-chno="652" channel-id="DanceTVDeepHouseDistrict.ee@SD" tvg-country="EE" tvg-language="eng" group-title="Bnagla",DanceTV Deep House District
 https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
 #EXTINF:-1 tvg-id="GREATmovies.uk" tvg-name="GREAT! Movies" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/great-movies-1080p-9cc0399e3e.png" tvg-chno="668" channel-id="GREATmovies.uk" tvg-country="GB" tvg-language="eng" group-title="Bnagla",GREAT! Movies
@@ -172,16 +170,16 @@ https://lightning-now90s-samsungnz.amagi.tv/playlist720p.m3u8
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 #EXTINF:-1 tvg-id="RetroMusicTV.cz" tvg-name="Retro Music TV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/retro-music-tv-1080p-610715c3c9.png" tvg-chno="747" channel-id="RetroMusicTV.cz" tvg-country="CZ" tvg-language="ces" group-title="Indian music",Retro Music TV
 https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.totalmusicdance" tvg-name="Totalmusic Dance" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/totalmusic-dance-1080p-47a0a56822.png" tvg-chno="770" channel-id="custom.totalmusicdance" tvg-country="US" tvg-language="eng" group-title="Indian music",Totalmusic Dance
-https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="Totalmusic.uk" tvg-name="Totalmusic" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/totalmusic-1080p-4921970701.png" tvg-chno="768" channel-id="Totalmusic.uk" tvg-country="GB" tvg-language="eng" group-title="Indian music",Totalmusic
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="Totalmusic80s.uk@HD" tvg-name="Totalmusic 80s" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/totalmusic-80s-1080p-4c7ec66995.png" tvg-chno="769" channel-id="Totalmusic80s.uk@HD" tvg-country="GB" tvg-language="eng" group-title="Indian music",Totalmusic 80s
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="RUBY.intl" tvg-name="Первый Музыкальный RU BY" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/first-music-channel-russia-1080p.png" tvg-chno="803" channel-id="RUBY.intl" tvg-country="BY" tvg-language="rus" group-title="Bnagla",Первый Музыкальный RU BY
-http://rtmp.one.by:2200
+#EXTINF:-1 tvg-id="custom.totalmusicdance" tvg-name="Totalmusic Dance" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/totalmusic-dance-1080p-47a0a56822.png" tvg-chno="770" channel-id="custom.totalmusicdance" tvg-country="US" tvg-language="eng" group-title="Indian music",Totalmusic Dance
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="XITEHits.nl@UK" tvg-name="XITE Hits UK" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/xite-hits-germany-1080p.png" tvg-chno="797" channel-id="XITEHits.nl@UK" tvg-country="GB" tvg-language="eng" group-title="Bnagla",XITE Hits UK
 https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="RUBY.intl" tvg-name="Первый Музыкальный RU BY" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/first-music-channel-russia-1080p.png" tvg-chno="803" channel-id="RUBY.intl" tvg-country="BY" tvg-language="rus" group-title="Bnagla",Первый Музыкальный RU BY
+http://rtmp.one.by:2200
 #EXTINF:-1 tvg-id="custom.vevoretro" tvg-name="Vevo Retro" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/vevo-retro-rock-1080p.png" tvg-chno="789" channel-id="custom.vevoretro" tvg-country="US" tvg-language="eng" group-title="Bnagla",Vevo Retro
 https://jmp2.uk/stvp-ESBD230000289
 #EXTINF:-1 tvg-id="AnimalPlanet.in@SD" tvg-name="Animal Planet" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/animal-planet.png" tvg-chno="808" channel-id="AnimalPlanet.in@SD" tvg-country="IN" tvg-language="eng;hin;tam" group-title="documentary",Animal Planet
@@ -226,16 +224,16 @@ https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/ts-eu-w
 https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
 #EXTINF:-1 tvg-id="MoviePunjab.in@SD" tvg-name="Movie Punjab_399" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/movie-punjab-720p.png" channel-id="MoviePunjab.in@SD" tvg-country="IN" tvg-language="pan" group-title="Back channel",Movie Punjab_399
 https://mumt01.tangotv.in/O5aw8Zn3MOVIEPUNJAB/index.m3u8
-#EXTINF:-1 tvg-id="RetroMusicTV.cz" tvg-name="Retro Music TV_483" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/retro-music-tv-1080p-610715c3c9.png" channel-id="RetroMusicTV.cz" tvg-country="CZ" tvg-language="ces" group-title="Back channel",Retro Music TV_483
-http://stream.mediawork.cz/retrotv//retrotvHQ1/playlist.m3u8
 #EXTINF:-1 tvg-id="RajMusixTelugu.in@SD" tvg-name="Raj Musix Telugu_476" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/raj-musix-telugu-720p-e8fd0fb178.png" channel-id="RajMusixTelugu.in@SD" tvg-country="IN" tvg-language="tel" group-title="Back channel",Raj Musix Telugu_476
 https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/index.m3u8
+#EXTINF:-1 tvg-id="RetroMusicTV.cz" tvg-name="Retro Music TV_483" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/retro-music-tv-1080p-610715c3c9.png" channel-id="RetroMusicTV.cz" tvg-country="CZ" tvg-language="ces" group-title="Back channel",Retro Music TV_483
+http://stream.mediawork.cz/retrotv//retrotvHQ1/playlist.m3u8
 #EXTINF:-1 tvg-id="RTV.bd" tvg-name="RTV_488" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/verified-rtv-bangladesh-720p-6421f55b0f.png" channel-id="RTV.bd" tvg-country="BD" tvg-language="ben" group-title="Back channel",RTV_488
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
-#EXTINF:-1 tvg-id="RTV.bd" tvg-name="RTV_491" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/verified-rtv-bangladesh-720p-6421f55b0f.png" channel-id="RTV.bd" tvg-country="BD" tvg-language="ben" group-title="Back channel",RTV_491
-https://tvsen6.aynaott.com/rtv/index.m3u8
 #EXTINF:-1 tvg-id="RTV.bd" tvg-name="RTV_490" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/verified-rtv-bangladesh-720p-6421f55b0f.png" channel-id="RTV.bd" tvg-country="BD" tvg-language="ben" group-title="Back channel",RTV_490
 https://tvsen5.aynaott.com/RtvHD/index.m3u8
+#EXTINF:-1 tvg-id="RTV.bd" tvg-name="RTV_491" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/verified-rtv-bangladesh-720p-6421f55b0f.png" channel-id="RTV.bd" tvg-country="BD" tvg-language="ben" group-title="Back channel",RTV_491
+https://tvsen6.aynaott.com/rtv/index.m3u8
 #EXTINF:-1 tvg-id="Totalmusic.uk" tvg-name="Totalmusic_546" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/totalmusic-1080p-4921970701.png" channel-id="Totalmusic.uk" tvg-country="GB" tvg-language="eng" group-title="Back channel",Totalmusic_546
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-name="B4U Bhojpuri_581" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/b4u-bhojpuri-1080p.png" channel-id="B4UBhojpuri.in@SD" tvg-country="IN" tvg-language="hin" x-discovery-source-country="IN" group-title="Back channel",B4U Bhojpuri_581
