@@ -4,8 +4,8 @@
 # 📻 Live Radio Playlist
 # 🖥️ Developed by: Ahammad Ali
 # 🔗 Telegram: https://t.me/banglatvlivefree
-# 🕒 Last Updated: 2026-12-09 06:23:09 (BD Time)
-# 📻 Radio Count: 38
+# 🕒 Last Updated: 2026-12-09 19:47:12 (BD Time)
+# 📻 Radio Count: 39
 #=================================
 
 #EXTINF:-1 tvg-name="Saudia Radio" tvg-logo="https://s3.aynaott.com/storage/76d7d7446ee57ec14ff67c1678725d19" group-title="Latest",Saudia Radio
@@ -82,5 +82,7 @@ http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
 http://web.onair-radio.eu:1935/explorecy/explorecy/playlist.m3u8
 #EXTINF:-1 tvg-id="SharjahRadioQuran.ae" tvg-name="Sharjah Radio Quran" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/quran-radio-tv-smc-5a89eb563b0115e7405d.png" tvg-chno="978" channel-id="SharjahRadioQuran.ae" tvg-country="AE" tvg-language="ara" group-title="Islami",Sharjah Radio Quran
 https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
+#EXTINF:-1 tvg-id="IzzahTV.id@SD" tvg-name="Izzah TV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/izzah-tv-e578af7094d088aeb7f1.png" channel-id="IzzahTV.id@SD" tvg-country="ID" tvg-language="ind" group-title="Bnagla",Izzah TV
+https://streaming.radiosalamjambi.com/izzahtv.m3u8
 #EXTINF:-1 tvg-id="SharjahRadioQuran.ae" tvg-name="Sharjah Radio Quran_529" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/quran-radio-tv-smc-5a89eb563b0115e7405d.png" channel-id="SharjahRadioQuran.ae" tvg-country="AE" tvg-language="ara" group-title="Back channel",Sharjah Radio Quran_529
 http://66.45.232.131:9994/;stream.mp3
