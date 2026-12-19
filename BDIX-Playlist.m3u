@@ -3,7 +3,7 @@
 #=================================
 # 🖥️ Developed by: Ahammad Ali
 # 🔗 Telegram: https://t.me/banglatvlivefree
-# 🕒 Last Updated: 2026-12-19 23:57:04 (BD Time)
+# 🕒 Last Updated: 2026-12-20 02:44:40 (BD Time)
 # 📺 Channels Count: 1975
 #=================================
 
@@ -1210,10 +1210,10 @@ https://news.cgtn.com/resource/live/espanol/cgtn-e.m3u8
 https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
 #EXTINF:-1 tvg-name="RTVE 24H" tvg-logo="https://i.imgur.com/WTDKOoM.png" group-title="News (ES)",RTVE 24H
 https://ztnr.rtve.es/ztnr/1694255.m3u8
-#EXTINF:-1 tvg-id="tapmad-20761" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974121741020x576.jpg" group-title="Football", Valencia vs Espanyol - MATCHDAY 17 - LaLiga 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-21163" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972896341020x576.jpg" group-title="Mma", Lapilus vs Mckee - Final - PFL 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20762" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974135901020x576.jpg" group-title="Football", Barcelona vs Real Sociedad - MATCHDAY 17 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="btv" tvg-name="BTV" tvg-logo="http://198.195.239.50/img/channels/BTV.HD.png", BTV
 https://iptv-proxy.ahmed-bd-org.workers.dev/btv/index.m3u8
 #EXTINF:-1 tvg-id="btv-world" tvg-name="BTV WORLD" tvg-logo="http://198.195.239.50/img/channels/BTV.HD.png", BTV WORLD
